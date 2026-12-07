@@ -31,6 +31,18 @@ Les trois fichiers d’origine sont conservés sans modification. Le dossier `co
 
 ## 🚀 Démarrer
 
+### 📥 Télécharger Cisco Packet Tracer 9.0.1
+
+Choisissez le lien correspondant à votre système d’exploitation. Les fichiers sont hébergés sur MEGA.
+
+| Système d’exploitation | Téléchargement |
+| --- | --- |
+| 🪟 Microsoft Windows | [Télécharger Packet Tracer 9.0.1](https://mega.nz/file/j8Z1ATDY#P2eUyjFYI8vRIixS1zD6mknYrlIQkQYRQdnFFOGU0KQ) |
+| 🍎 macOS | [Télécharger Packet Tracer 9.0.1](https://mega.nz/file/uhRVHK7I#EAOiv_Y4VgQovcNjLj2fq9fDujCmpo2oU9y7BGb5hmY) |
+| 🐧 GNU/Linux | [Télécharger Packet Tracer 9.0.1](https://mega.nz/file/6s512QpC#CnwkGGuHYtCCM4f3_Hq9JNV1TOdETEfjuJjPPGgvK6w) |
+
+### 🛠️ Préparer la maquette
+
 1. Téléchargez le dépôt avec **Code > Download ZIP**, puis décompressez-le.
 2. Utilisez **Cisco Packet Tracer 9.0.1**, version indiquée par le sujet.
 3. Ouvrez `packet-tracer/ATLANTIS_Depart.pkt` et enregistrez une copie sous `ATLANTIS_GROUPE_X.pkt`.
