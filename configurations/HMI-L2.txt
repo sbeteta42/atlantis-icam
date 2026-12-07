@@ -1,0 +1,12 @@
+HMI-L2
+Modèle Packet Tracer : HMI-PT
+Nom affiché : HMI-L2
+Rôle : Pupitre local de la ligne 2.
+
+- Câblage : SW-ATELIER FastEthernet0/3 vers HMI-L2 GigabitEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner GigabitEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 192.168.20.20
+- Masque : 255.255.255.0
+- Passerelle par défaut : 192.168.20.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.

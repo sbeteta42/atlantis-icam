@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">ATLANTIS | Réseau industriel</title><desc id="desc">ICAM Strasbourg, SNI 5, EC09-SNI-UrbaSI. VLAN, routage, ACL et continuité OT/IT.</desc>
+<rect width="1200" height="280" rx="18" fill="#10253e"/>
+<rect x="0" y="0" width="12" height="280" fill="#23c8b4"/>
+<g transform="translate(46 53)" stroke="#23c8b4" stroke-width="4" fill="none" stroke-linejoin="round">
+<path d="M0 131V48L40 72V48L80 72V17H103V131Z"/><path d="M13 95H27V112H13Z M45 95H59V112H45Z M77 95H91V112H77Z"/>
+<path d="M118 86H145M145 43V129M145 43H173M145 129H173"/>
+<rect x="173" y="28" width="30" height="30" rx="4"/><rect x="173" y="114" width="30" height="30" rx="4"/>
+</g>
+<text x="300" y="77" font-family="Arial, sans-serif" font-size="18" fill="#91a9c2" letter-spacing="3">ICAM STRASBOURG · SNI 5 · BETETA</text>
+<text x="298" y="140" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">ATLANTIS</text>
+<text x="300" y="183" font-family="Arial, sans-serif" font-size="26" fill="#dce9f5">Configurer et tester un réseau industriel</text>
+<text x="300" y="228" font-family="Arial, sans-serif" font-size="19" fill="#23c8b4">VLAN  ·  ROUTAGE  ·  ACL  ·  CONTINUITÉ OT/IT</text>
+</svg>

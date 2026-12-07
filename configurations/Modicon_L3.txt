@@ -1,0 +1,9 @@
+Modicon L3
+Modèle Packet Tracer : PLC-PT
+Nom affiché : Modicon L3
+Rôle : Automate série. Modbus RTU / RS-485 vers la passerelle. Repère physique sans adresse Ethernet dans cette maquette.
+
+- Placer l’automate près de la passerelle. Ne brancher aucun câble Ethernet.
+- Config > interface Ethernet : Port Status Off ; supprimer toute adresse IPv4 préremplie.
+- Aucune adresse, aucun masque, aucune passerelle à attribuer.
+- Ajouter une note « Modbus RTU sur RS-485 - Modicon L3 ↔ Passerelle L3 ».

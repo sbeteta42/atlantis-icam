@@ -1,0 +1,14 @@
+Historian
+Modèle Packet Tracer : DataHistorianServer
+Nom affiché : Historian
+Rôle : Historique des mesures, états et alarmes. Accès depuis OT seulement.
+
+- Câblage : SW-ATELIER FastEthernet0/6 vers Historian GigabitEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner GigabitEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 192.168.40.20
+- Masque : 255.255.255.0
+- Passerelle par défaut : 192.168.40.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.
+
+- Utiliser GigabitEthernet0. Laisser GigabitEthernet1 sans adresse et sans câble.

@@ -1,0 +1,65 @@
+enable
+configure terminal
+hostname SW-ATELIER
+vlan 10
+name OT_L1
+exit
+vlan 20
+name OT_L2
+exit
+vlan 30
+name OT_L3
+exit
+vlan 40
+name OT_SCADA
+exit
+interface FastEthernet0/1
+description S7-1500
+switchport mode access
+switchport access vlan 10
+spanning-tree portfast
+no shutdown
+exit
+interface FastEthernet0/2
+description M340
+switchport mode access
+switchport access vlan 20
+spanning-tree portfast
+no shutdown
+exit
+interface FastEthernet0/3
+description HMI-L2
+switchport mode access
+switchport access vlan 20
+spanning-tree portfast
+no shutdown
+exit
+interface FastEthernet0/4
+description GW-L3
+switchport mode access
+switchport access vlan 30
+spanning-tree portfast
+no shutdown
+exit
+interface FastEthernet0/5
+description SCADAProd
+switchport mode access
+switchport access vlan 40
+spanning-tree portfast
+no shutdown
+exit
+interface FastEthernet0/6
+description Historian
+switchport mode access
+switchport access vlan 40
+spanning-tree portfast
+no shutdown
+exit
+interface GigabitEthernet0/1
+description Trunk R-ATLANTIS Gi0/0
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30,40
+no shutdown
+exit
+end
+write memory

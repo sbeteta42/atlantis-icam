@@ -1,0 +1,12 @@
+Siemens S7-1500
+Modèle Packet Tracer : PLC-PT
+Nom affiché : Siemens S7-1500
+Rôle : Automate de L1. Profinet et IO-Link sur le terrain ; OPC UA activable selon le scénario.
+
+- Câblage : SW-ATELIER FastEthernet0/1 vers Siemens S7-1500 GigabitEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner GigabitEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 192.168.10.10
+- Masque : 255.255.255.0
+- Passerelle par défaut : 192.168.10.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.

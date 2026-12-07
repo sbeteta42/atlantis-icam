@@ -1,0 +1,12 @@
+Schneider M340
+Modèle Packet Tracer : PLC-PT
+Nom affiché : Schneider M340
+Rôle : Automate L2. Modbus TCP pour les E/S, les variateurs et le pupitre.
+
+- Câblage : SW-ATELIER FastEthernet0/2 vers Schneider M340 GigabitEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner GigabitEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 192.168.20.10
+- Masque : 255.255.255.0
+- Passerelle par défaut : 192.168.20.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.

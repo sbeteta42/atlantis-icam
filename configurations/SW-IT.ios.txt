@@ -1,0 +1,15 @@
+enable
+configure terminal
+hostname SW-IT
+interface Vlan1
+ip address 10.10.0.2 255.255.0.0
+no shutdown
+exit
+interface GigabitEthernet0/1
+description Vers R-ATLANTIS
+switchport mode access
+no shutdown
+exit
+ip default-gateway 10.10.0.1
+end
+write memory

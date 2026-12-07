@@ -1,0 +1,16 @@
+ERP
+Modèle Packet Tracer : Server-PT
+Nom affiché : ERP
+Rôle : Planification, stocks, comptabilité et facturation. Position en IT retenue pour le TP.
+
+- Câblage : SW-IT FastEthernet0/2 vers ERP FastEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner FastEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 10.10.2.10
+- Masque : 255.255.0.0
+- Passerelle par défaut : 10.10.0.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.
+
+Dans Services, désactiver HTTP, HTTPS, FTP, TFTP, DNS, DHCP, NTP, SYSLOG, AAA et EMAIL (SMTP/POP3) si disponibles. 
+
+- Ce TP teste IPv4 et ICMP.

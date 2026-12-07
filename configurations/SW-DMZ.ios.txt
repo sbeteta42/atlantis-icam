@@ -1,0 +1,15 @@
+enable
+configure terminal
+hostname SW-DMZ
+interface Vlan1
+ip address 172.20.50.2 255.255.255.0
+no shutdown
+exit
+interface GigabitEthernet0/1
+description Vers R-ATLANTIS
+switchport mode access
+no shutdown
+exit
+ip default-gateway 172.20.50.1
+end
+write memory

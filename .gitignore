@@ -1,0 +1,7 @@
+# Fichiers de travail et copies des groupes
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+ATLANTIS_GROUPE_*.pkt
+ATLANTIS_Avant_Essais.pkt

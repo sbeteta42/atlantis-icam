@@ -1,0 +1,46 @@
+enable
+configure terminal
+hostname R-ATLANTIS
+access-list 101 deny ip any host 192.168.40.20
+access-list 101 permit ip any any
+access-list 102 deny ip any host 192.168.40.20
+access-list 102 permit ip any any
+interface GigabitEthernet0/0
+description Trunk OT vers SW-ATELIER
+no ip address
+no shutdown
+exit
+interface GigabitEthernet0/0.10
+description OT_L1
+encapsulation dot1Q 10
+ip address 192.168.10.1 255.255.255.0
+exit
+interface GigabitEthernet0/0.20
+description OT_L2
+encapsulation dot1Q 20
+ip address 192.168.20.1 255.255.255.0
+exit
+interface GigabitEthernet0/0.30
+description OT_L3
+encapsulation dot1Q 30
+ip address 192.168.30.1 255.255.255.0
+exit
+interface GigabitEthernet0/0.40
+description OT_SCADA
+encapsulation dot1Q 40
+ip address 192.168.40.1 255.255.255.0
+exit
+interface GigabitEthernet0/1
+description DMZ industrielle - plage proposee
+ip address 172.20.50.1 255.255.255.0
+ip access-group 102 in
+no shutdown
+exit
+interface GigabitEthernet0/2
+description Reseau IT - couper ce port pour evenement A
+ip address 10.10.0.1 255.255.0.0
+ip access-group 101 in
+no shutdown
+exit
+end
+write memory

@@ -1,0 +1,15 @@
+MESX
+Modèle Packet Tracer : Server-PT
+Nom affiché : MESX
+Rôle : Ordres de fabrication, déclarations, rejets et changements de format.
+
+- Câblage : SW-IT FastEthernet0/1 vers MESX FastEthernet0.
+- Allumer l’appareil. Ouvrir Config et sélectionner FastEthernet0.
+- Port Status On ; IPv4 statique.
+- Adresse IPv4 : 10.10.1.10
+- Masque : 255.255.0.0
+- Passerelle par défaut : 10.10.0.1 (Config > Settings ou Desktop > IP Configuration).
+- DHCP client désactivé ; DNS non requis.
+
+Dans Services, désactiver HTTP, HTTPS, FTP, TFTP, DNS, DHCP, NTP, SYSLOG, AAA et EMAIL (SMTP/POP3) si disponibles. 
+- Ce TP teste IPv4 et ICMP.
